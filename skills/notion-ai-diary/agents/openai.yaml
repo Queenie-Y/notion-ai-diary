@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion AI Diary"
+  short_description: "Write Notion diary entries with optional cover images"
+  default_prompt: "Write today's diary and save it into my Notion diary database"
